@@ -376,7 +376,7 @@
 
     if (!plane.querySelector("img")) {
       plane.innerHTML =
-        '<img src="plane-sharu.webp" alt="" width="420" height="368">';
+        '<img src="plane-sharu.webp" alt="" width="420" height="368" loading="eager" decoding="async">';
     }
 
     target = progress();
